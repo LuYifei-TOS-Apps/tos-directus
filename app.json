@@ -1,0 +1,33 @@
+{
+  "id": "directus",
+  "recipe": "directus-v1",
+  "version": "12.7.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-directus#readme",
+  "official": "https://github.com/directus/directus",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Directus",
+      "auth": "Monospace Inc.",
+      "descript": "Manage content collections and files with a data studio and an HTTP API.",
+      "important": "Data Studio on port 19176. Core tier sends upstream usage reports. See the privacy policy.",
+      "release_note": "First TOS release with SQLite and generated administrator credentials."
+    },
+    "zh-cn": {
+      "name": "Directus",
+      "auth": "Monospace Inc.",
+      "descript": "通过网页工作台和 HTTP API 管理内容集合及文件。",
+      "important": "数据工作台使用 19176 端口。Core 版本会向上游发送使用统计，详见隐私政策。",
+      "release_note": "首次发布 TOS 版本，提供 SQLite 和自动生成的管理员凭据。"
+    },
+    "zh-hk": {
+      "name": "Directus",
+      "auth": "Monospace Inc.",
+      "descript": "透過網頁工作台及 HTTP API 管理內容集合和檔案。",
+      "important": "資料工作台使用 19176 連接埠。Core 版本會向上游傳送使用統計，詳見私隱政策。",
+      "release_note": "首次發佈 TOS 版本，提供 SQLite 及自動產生的管理員憑證。"
+    }
+  }
+}
